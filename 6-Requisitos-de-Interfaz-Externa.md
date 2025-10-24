@@ -1,6 +1,6 @@
-## 3. Requisitos de Interfaces Externas
+## 6. Requisitos de Interfaces Externas
 
-### 3.1 Interfaces de Usuario
+### 6.1 Interfaces de Usuario
 
 La interfaz de usuario de **AgroLink** está diseñada para ser **intuitiva, accesible y adaptable al contexto rural**, asegurando que campesinos y distribuidores puedan utilizar la plataforma sin necesidad de experiencia técnica previa.
 Se sigue una línea de diseño **simple, visual y educativa**, basada en principios de **usabilidad universal y diseño inclusivo**, priorizando la legibilidad, el contraste y la navegación guiada por IA.
@@ -20,7 +20,7 @@ Se sigue una línea de diseño **simple, visual y educativa**, basada en princip
 
 ---
 
-### 3.2 Interfaces de Hardware
+### 6.2 Interfaces de Hardware
 
 **AgroLink** está diseñada para funcionar eficientemente en una amplia gama de dispositivos, incluyendo aquellos utilizados en zonas rurales con recursos limitados.
 
@@ -39,7 +39,7 @@ Se sigue una línea de diseño **simple, visual y educativa**, basada en princip
 
 ---
 
-### 3.3 Interfaces de Software
+### 6.3 Interfaces de Software
 
 Para ofrecer una experiencia robusta y escalable, **AgroLink** se integrará con diversos componentes de software y servicios externos.
 
@@ -72,7 +72,7 @@ Para ofrecer una experiencia robusta y escalable, **AgroLink** se integrará con
 
 ---
 
-### 3.4 Interfaces de Comunicaciones
+### 6.4 Interfaces de Comunicaciones
 
 Las comunicaciones entre los módulos del sistema **AgroLink** están diseñadas para garantizar **seguridad, eficiencia y compatibilidad con redes rurales**.
 

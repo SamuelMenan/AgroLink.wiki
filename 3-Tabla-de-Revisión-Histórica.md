@@ -11,7 +11,7 @@
     <td align="center">1.0</td>
     <td align="center">18 de Octubre de 2025</td>
     <td>Creación del documento inicial del proyecto AgroLink</td>
-    <td>Samuel Esteban Mena Pupiales, Santiago Bustos López, Juan Enríquez Córdoba, Ronald Benavides Bastidas, Michael Lagos Rosero, Nicolás Bastidas Calvache</td>
+    <td>Samuel Esteban Mena Pupiales, Santiago Bustos López, Juan Enríquez Córdoba</td>
   </tr>
   <tr>
     <td align="center">1.1</td>
@@ -23,13 +23,13 @@
     <td align="center">1.2</td>
     <td align="center">28 de Octubre de 2025</td>
     <td>Implementación de rutas principales (Home, Login, Dashboard, Productos) y primeros componentes visuales</td>
-    <td>Nicolás Bastidas, Santiago Bustos</td>
+    <td>Santiago Bustos</td>
   </tr>
   <tr>
     <td align="center">1.3</td>
     <td align="center">2 de Noviembre de 2025</td>
     <td>Integración del módulo de autenticación con Supabase y creación del contexto global de usuario</td>
-    <td>Ronald Benavides, Michael Lagos</td>
+    <td>Santiago Bustos, Samuel Mena</td>
   </tr>
   <tr>
     <td align="center">1.4</td>

@@ -1,104 +1,155 @@
-# 2. Descripción
+# **2. Descripción**
 
-## 2.1 Perspectiva del Producto
-
-**AgroLink** se concibe como una plataforma web independiente destinada a conectar directamente a los campesinos productores con grandes distribuidores, minoristas y consumidores finales, eliminando intermediarios que reducen los ingresos de los agricultores.
-
-El sistema está inspirado en modelos de comercio electrónico, pero adaptado al contexto rural latinoamericano, ofreciendo una interfaz sencilla, un asistente con inteligencia artificial (IA) educativa y un sistema logístico integrado.
-
-AgroLink puede funcionar como un producto autónomo o integrarse dentro de un **ecosistema agrícola digital más amplio**, mediante el uso de **APIs** que permitan conectarse con aplicaciones móviles, servicios de transporte, soluciones de pago en línea y plataformas de conectividad satelital (como Starlink).
+## **2.1. Perspectiva del Producto**
 
 ---
 
-## 2.2 Funciones del Producto
+La perspectiva del producto para **AgroLink** se centra en ofrecer una plataforma integral que conecte a campesinos, distribuidores, asociaciones rurales y consumidores finales dentro de un ecosistema agrícola digital.
+AgroLink busca **modernizar el proceso de comercialización agrícola**, eliminando intermediarios, garantizando precios justos y promoviendo la sostenibilidad económica de las comunidades rurales.
 
-El sistema permitirá realizar las siguientes funciones principales:
-
-* Registro de campesinos, distribuidores y consumidores.
-* Creación y edición de perfiles con datos básicos, ubicación y tipo de producción.
-* Carga de productos agrícolas con imágenes, precios y descripciones.
-* Visualización de un catálogo nacional de productos.
-* Compra directa entre consumidores o distribuidores y productores.
-* Sistema de pago y confirmación de pedido.
-* Asistente virtual con IA para guiar al campesino en el uso de la plataforma.
-* Calificación y comentarios sobre los productos y vendedores.
-* Gestión de pedidos, inventario y entregas.
-* Panel administrativo para monitoreo de usuarios y transacciones.
-* Estadísticas sobre ventas, impacto económico y sostenibilidad ambiental.
-* Comunicación directa entre comprador y campesino.
-
-![Interfaz de ejemplo del sistema AgroLink](https://github.com/user-attachments/assets/20b4e925-5a63-4182-b4bc-ddfcbd8368af)
+La plataforma se integra como un sistema independiente, pero escalable, que puede comunicarse con aplicaciones móviles, servicios logísticos y entidades gubernamentales a través de **APIs**.
+Su diseño prioriza la **accesibilidad, facilidad de uso y estabilidad en entornos rurales**, incluso con conectividad limitada.
 
 ---
 
-## 2.3 Clases de Usuarios y Características
+## **2.2. Funciones del Producto**
 
-### Clases de Usuarios
+---
 
-1. **Campesino/Productor:**
-   Usuario principal del sistema. Publica productos agrícolas, gestiona pedidos, controla inventarios y recibe pagos directamente. Puede apoyarse en el asistente de IA para aprender el uso de la plataforma.
+AgroLink proporcionará las siguientes funciones principales:
 
-2. **Distribuidor/Consumidor:**
-   Usuario comprador que puede acceder al catálogo, realizar pedidos, calificar productores y generar comentarios o reseñas.
+* **Gestión de Usuarios:** Registro y autenticación de campesinos, distribuidores y compradores.
+* **Gestión de Productos:** Publicación, edición y eliminación de productos agrícolas con detalles como precio, descripción, cantidad y fotografías.
+* **Gestión de Pedidos:** Compra directa entre usuarios, con notificaciones automáticas de confirmación.
+* **Chat y Soporte:** Sistema de mensajería directa y asistente virtual basado en IA para guiar a los usuarios.
+* **Panel Administrativo:** Control y supervisión de usuarios, productos y transacciones.
+* **Integraciones Externas:** APIs de logística, mapas y pasarelas de pago.
+* **Educación Digital:** Módulo interactivo de aprendizaje para campesinos sobre uso del sistema y buenas prácticas agrícolas digitales.
+
+### *Flujo General del Sistema*
+
+#### Diagrama de Contexto — Versión 2.0
+
+![Diagrama de Contexto AgroLink](https://github.com/user-attachments/assets/9f08c70f-80d2-4a01-aa89-6323e3bc1dc9)
+
+---
+
+## **2.3. Clases de Usuario y Características**
+
+---
+
+### *Clases de Usuario*
+
+1. **Campesino:**
+
+   * Publica productos agrícolas.
+   * Administra su inventario.
+   * Recibe notificaciones de ventas y calificaciones.
+
+2. **Distribuidor / Comprador:**
+
+   * Busca productos por tipo, precio o ubicación.
+   * Realiza pedidos y califica a los productores.
 
 3. **Administrador del Sistema:**
-   Supervisa las operaciones de la plataforma, valida registros, monitorea transacciones y mantiene la seguridad e integridad de los datos.
 
-4. **Asistente Virtual con IA:**
-   Agente conversacional integrado que orienta al campesino en tareas básicas, resuelve dudas frecuentes y promueve el aprendizaje digital.
+   * Supervisa usuarios, productos y reportes.
+   * Gestiona alertas y soporte técnico.
 
-![Diagrama de usuarios - AgroLink](https://github.com/user-attachments/assets/f31c0831-e016-4431-8ec2-06d520ceab34)
+4. **Asistente Virtual (IA):**
 
----
+   * Brinda orientación al usuario.
+   * Explica funciones básicas y responde preguntas.
 
-## 2.4 Entorno de Operación
+#### Diagrama de Clases — Versión 2.0
 
-La aplicación funcionará en un entorno **web multiplataforma**, accesible desde zonas urbanas y rurales mediante conexión terrestre o satelital.
-
-* **Plataformas de Hardware:** Computadoras de escritorio, portátiles, tabletas y dispositivos móviles.
-* **Sistemas Operativos:** Windows, macOS, Linux y Android.
-* **Navegadores Compatibles:** Google Chrome, Mozilla Firefox, Microsoft Edge y Safari.
-* **Conectividad:** Compatible con redes 3G, 4G, 5G y satelital (Starlink o equivalentes).
+![Diagrama de Clases AgroLink](https://github.com/user-attachments/assets/700eeb3a-bbe3-4473-9914-e3dc4e9791f2)
 
 ---
 
-## 2.5 Restricciones de Diseño e Implementación
-
-### Restricciones de Diseño
-
-* **Lenguaje de Backend:** Node.js (recomendado) o Python (alternativo).
-* **Framework de Frontend:** React.js con TypeScript y TailwindCSS (para interfaz adaptada al entorno rural).
-* **Base de Datos:** Supabase o Firebase, según la disponibilidad de conexión.
-* **Normativas de Seguridad:** Cumplimiento con el **RGPD** y la **Ley 1581 de 2012 (Protección de Datos Personales en Colombia)**.
-* **Interoperabilidad:** Debe permitir integración con servicios de pago, logística y conectividad.
-* **Sostenibilidad:** Minimizar el uso de recursos de red y almacenamiento para facilitar el acceso desde zonas de baja conectividad.
+## **2.4. Entorno de Operación**
 
 ---
 
-## 2.6 Documentación del Usuario
+El sistema **AgroLink** está diseñado para operar en entornos rurales y urbanos con acceso a internet variable, optimizado para equipos de bajo rendimiento.
 
-La documentación incluirá:
+**Sistemas Operativos Compatibles:**
 
-* **Manual del Usuario:** Guía paso a paso sobre registro, carga de productos y gestión de pedidos.
-* **Centro de Ayuda en Línea:** Accesible directamente desde la aplicación, con respuestas rápidas y soporte del asistente IA.
-* **Tutoriales Interactivos:** Videos y guías breves diseñadas para usuarios rurales con poca experiencia digital.
-* **FAQ (Preguntas Frecuentes):** Sección con soluciones comunes y enlaces a recursos educativos.
+* `Windows`, `macOS`, `Linux` (plataformas de escritorio).
+* `Android` y `iOS` (dispositivos móviles).
+
+**Navegadores Compatibles:**
+
+* `Google Chrome`, `Mozilla Firefox`, `Opera`, `Microsoft Edge`, `Safari`.
+
+**Dispositivos Compatibles:**
+
+* Computadores de escritorio, portátiles, tablets y teléfonos móviles.
+
+**Requisitos Técnicos:**
+
+* Conexión mínima recomendada de 1 Mbps.
+* Resolución mínima: 1024x768 píxeles.
+* 2 GB de RAM como mínimo para operación estable.
 
 ---
 
-## 2.7 Supuestos y Dependencias
+## **2.5. Restricciones de Diseño e Implementación**
 
-### Supuestos
+---
 
-* Los usuarios cuentan con **algún tipo de conexión a Internet**, aunque sea limitada.
-* Los campesinos poseen **dispositivos móviles o computadores básicos** capaces de acceder al sistema.
-* Los distribuidores y consumidores utilizarán navegadores actualizados.
+### *Restricciones de Diseño*
 
-### Dependencias
+* **Lenguaje de Programación:**
+  El sistema será desarrollado con `TypeScript` y `React` para el frontend, junto con un backend en `Node.js` y `Express`.
+* **Base de Datos:**
+  Se utilizará `PostgreSQL` como gestor de base de datos principal.
+* **Seguridad:**
+  Implementación de cifrado `AES` y autenticación basada en `JWT`.
+* **Accesibilidad Rural:**
+  Interfaz ligera y optimizada para baja conectividad, con un modo de carga diferida.
+* **Interfaz de Usuario:**
+  Diseño basado en `Material UI` y `ShadCN/UI`, con tipografía legible y elementos grandes.
+* **Compatibilidad:**
+  Compatible con navegadores modernos y versiones móviles optimizadas.
 
-* **Servicios de Terceros:**
+---
 
-  * APIs de pasarelas de pago (por ejemplo, Wompi o PayU).
-  * APIs de geolocalización y mapas (Google Maps, OpenStreetMap).
-  * Programas de conectividad satelital (Starlink, HughesNet).
-  * Plataformas de transporte local o nacional para gestión logística.
+## **2.6. Documentación del Usuario**
+
+---
+
+* **Manual del Usuario:**
+  Incluye guías detalladas sobre registro, publicación de productos y gestión de pedidos.
+* **Guía de Inicio Rápido:**
+  Instrucciones resumidas para nuevos usuarios rurales.
+* **Asistencia en Línea:**
+  Chat interactivo con IA para resolver dudas dentro de la aplicación.
+* **Actualizaciones Regulares:**
+  Publicación de documentación digital (`PDF` y `Markdown`) con cada versión del sistema.
+* **Tutoriales Interactivos:**
+  Videos cortos y simulaciones prácticas sobre las principales funcionalidades.
+
+---
+
+## **2.7. Suposiciones y Dependencias**
+
+---
+
+### *Suposiciones*
+
+* Los usuarios disponen de conexión a internet intermitente o de baja velocidad.
+* Los campesinos cuentan con acceso a dispositivos móviles o computadores básicos.
+* Los distribuidores usarán la plataforma para compras en volumen.
+* Se respetan las regulaciones de comercio electrónico y protección de datos en Colombia.
+* El sistema tendrá mantenimiento continuo y soporte remoto.
+
+### *Dependencias*
+
+* **Servicios Externos:** APIs de transporte, mapas y pasarelas de pago.
+* **Base de Datos:** PostgreSQL como base principal.
+* **Hosting:** Dependencia de servicios en la nube (`Render`, `Vercel` o `Railway`).
+* **Frameworks:** React, Node.js, Express, ShadCN/UI y Tailwind CSS.
+* **Compatibilidad:** Navegadores actualizados y soporte progresivo para versiones anteriores.
+
+---

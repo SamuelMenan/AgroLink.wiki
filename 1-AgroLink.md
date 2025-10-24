@@ -39,7 +39,7 @@ Con AgroLink, el campo colombiano puede integrarse plenamente a la economía dig
 <ul style="list-style-position: inside; padding: 0; margin: 0;">
   <li><strong>Email:</strong></li>
   <li>- samuel.menapupi@campusucc.edu.co</li>
-  ### - [Juan José Enriquez](mailto::juan.enriquez@campusucc.edu.co)
+  <li>- Juan José Enriquez
   <li>- santiago.bustos@campusucc.edu.co</li>
 </ul>
 </div>

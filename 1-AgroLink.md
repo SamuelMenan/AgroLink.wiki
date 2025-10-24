@@ -10,7 +10,7 @@
   <p><strong>Presentado por:</strong></p>
   <ul style="list-style-position: inside; padding: 0; margin: 0;">
     <li>- Santiago Bustos López</li>
-    <li>- Juan Enríquez Córdoba</li>>
+    <li>- Juan Enríquez Córdoba</li>
     <li>- Samuel Esteban Mena Pupiales</li>
   </ul>
 

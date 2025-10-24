@@ -9,8 +9,8 @@
 <div align="center">
   <p><strong>Presentado por:</strong></p>
   <ul style="list-style-position: inside; padding: 0; margin: 0;">
-    <li>- Santiago Bustos López</li>
-    <li>- Juan Enríquez Córdoba</li>
+    ### - [Santiago Bustos López](mailto::santiago.bustos@campusucc.edu.co)
+    ### - [Juan José Enriquez](mailto::juan.enriquez@campusucc.edu.co)
     <li>- Samuel Esteban Mena Pupiales</li>
   </ul>
 

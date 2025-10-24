@@ -1,6 +1,6 @@
-# **2. Descripción**
+# **5. Descripción**
 
-## **2.1. Perspectiva del Producto**
+## **5.1. Perspectiva del Producto**
 
 ---
 
@@ -12,7 +12,7 @@ Su diseño prioriza la **accesibilidad, facilidad de uso y estabilidad en entorn
 
 ---
 
-## **2.2. Funciones del Producto**
+## **5.2. Funciones del Producto**
 
 ---
 
@@ -34,7 +34,7 @@ AgroLink proporcionará las siguientes funciones principales:
 
 ---
 
-## **2.3. Clases de Usuario y Características**
+## **5.3. Clases de Usuario y Características**
 
 ---
 
@@ -67,7 +67,7 @@ AgroLink proporcionará las siguientes funciones principales:
 
 ---
 
-## **2.4. Entorno de Operación**
+## **5.4. Entorno de Operación**
 
 ---
 
@@ -94,7 +94,7 @@ El sistema **AgroLink** está diseñado para operar en entornos rurales y urbano
 
 ---
 
-## **2.5. Restricciones de Diseño e Implementación**
+## **5.5. Restricciones de Diseño e Implementación**
 
 ---
 
@@ -115,7 +115,7 @@ El sistema **AgroLink** está diseñado para operar en entornos rurales y urbano
 
 ---
 
-## **2.6. Documentación del Usuario**
+## **5.6. Documentación del Usuario**
 
 ---
 
@@ -132,7 +132,7 @@ El sistema **AgroLink** está diseñado para operar en entornos rurales y urbano
 
 ---
 
-## **2.7. Suposiciones y Dependencias**
+## **5.7. Suposiciones y Dependencias**
 
 ---
 

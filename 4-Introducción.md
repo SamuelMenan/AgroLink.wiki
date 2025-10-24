@@ -1,6 +1,6 @@
-# **1. Introducción**
+# **4. Introducción**
 
-## **1.1 Propósito**
+## **4.1 Propósito**
 
 ### **Objetivo del Documento**
 
@@ -27,7 +27,7 @@ AgroLink es una **plataforma digital inclusiva** creada para **empoderar al camp
 
 ---
 
-## **1.2 Convenciones del Documento**
+## **4.2 Convenciones del Documento**
 
 ---
 
@@ -49,7 +49,7 @@ AgroLink es una **plataforma digital inclusiva** creada para **empoderar al camp
 
 ---
 
-## **1.3 Audiencia Destinada y Sugerencias de Lectura**
+## **4.3 Audiencia Destinada y Sugerencias de Lectura**
 
 ---
 
@@ -67,7 +67,7 @@ AgroLink es una **plataforma digital inclusiva** creada para **empoderar al camp
 
 ---
 
-# **1.4 Requerimientos del Sistema**
+# **4.4 Requerimientos del Sistema**
 
 ## **Alcance del Producto**
 
